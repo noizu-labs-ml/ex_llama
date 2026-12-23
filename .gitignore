@@ -52,3 +52,6 @@ ex_llama-*.tar
 
 # Built NIF artifacts (built locally by elixir_make, never shipped from git)
 /priv/*.so
+
+# Python exporter cache
+/scripts/__pycache__/
